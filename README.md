@@ -1,9 +1,13 @@
-## Hi there 👋
+## Hi I'm Mahtasin Nafis 👋
+###🐍 My GitHub Contributions as Snake Game!
 
+![snake gif](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg)
 <!--
 **NafiurRnafis04/NafiurRnafis04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+###🐍 My GitHub Contributions as Snake Game!
+
+![snake gif](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg)ere are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
