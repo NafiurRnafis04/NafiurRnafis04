@@ -18,3 +18,9 @@
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## 👀 Profile Views
+
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=NabidAlam&color=0891b2&style=for-the-badge&label=PROFILE+VIEWS)
