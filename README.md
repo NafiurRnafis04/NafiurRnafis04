@@ -5,7 +5,7 @@
 
 *Exploring Artificial Intelligence, building intelligent systems, and turning curiosity into research-driven solutions.*
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=CSE+Undergraduate+Student;Machine+Learning+Enthusiast;Developer;&center=true&vCenter=true&color=0891b2&size=25)
+![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=CS+Major;Machine+Learning+Enthusiast;Developer;&center=true&vCenter=true&color=0891b2&size=25)
 ---
  The Snake of My GitHub Contributions 🐍
 ![snake gif](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg)
